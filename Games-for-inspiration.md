@@ -1,14 +1,14 @@
-Inspired from
+## Inspired from
 
 - [Nuclear Throne](https://store.steampowered.com/app/242680/Nuclear_Throne/)
 - [Hotline Miami](https://store.steampowered.com/app/219150/Hotline_Miami/)
 - [Enter the Gungeon](https://store.steampowered.com/app/311690/Enter_the_Gungeon/)
 
-Online gameplay
+## Online gameplay
 
 - [Shell Shockers](https://shellshock.io/)
 
-Games to explore
+## Games to explore
 
 - [Voidigo](https://store.steampowered.com/app/1304680/Voidigo/)
 - [Brotato](https://store.steampowered.com/app/1942280/Brotato/)
